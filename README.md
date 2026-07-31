@@ -1,6 +1,6 @@
 # Vladislav Lytkin
 
-Student at HSE Lyceum focused on data science, machine learning. Preparing for university entrance exams in mathematics and computer science.
+Student at HSE Lyceum focused on data science and machine learning. Preparing for university entrance exams in mathematics and computer science.
 
 ## About me
 
@@ -14,7 +14,7 @@ Student at HSE Lyceum focused on data science, machine learning. Preparing for u
 
 ### [IBS School Analytics Dashboard](https://github.com/VladislavLytkin/IBS-Dashboard-2026)
 
-A full-stack analytics dashboard built during a summer internship at IBS.
+A full-stack analytics dashboard built during a summer practise at IBS.
 
 **Stack:** React, TypeScript, Node.js, Express, PostgreSQL
 
