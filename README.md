@@ -1,16 +1,27 @@
-## Hi there 👋
+# Vladislav Lytkin
 
-<!--
-**VladislavLytkin/VladislavLytkin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student at HSE Lyceum focused on data science, machine learning,
+maths and exams preparation
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Working with Python, data analysis, and machine learning
+- Conducting causal research using Difference-in-Differences
+- Building analytical web applications
+- Interested in quantitative research, applied statistics, and AI
+
+## Featured projects
+
+- [IBS School Analytics Dashboard](https://github.com/VladislavLytkin/IBS-Dashboard-2026)  
+  Full-stack analytical dashboard built with React, TypeScript, Node.js, and Express.
+
+- [Data Research at Lyceum](https://github.com/VladislavLytkin/DataResearchAtLyceum)  
+  Data analysis and research projects developed at HSE Lyceum.
+
+- [Algorithms and Data Structures](https://github.com/VladislavLytkin/FacultyOfComputerScienceLyceum)  
+  Python implementations and educational projects.
+
+## Technologies
+
+Python · pandas · NumPy · scikit-learn · statsmodels · Jupyter  
+SQL · React · TypeScript · Node.js · Express · Git
