@@ -1,27 +1,33 @@
 # Vladislav Lytkin
 
-Student at HSE Lyceum focused on data science, machine learning,
-maths and exams preparation
+Student at HSE Lyceum focused on data science, machine learning. Preparing for university entrance exams in mathematics and computer science.
 
 ## About me
 
-- Working with Python, data analysis, and machine learning
-- Conducting causal research using Difference-in-Differences
-- Building analytical web applications
+- Working with Python, data analysis, statistical modelling, and machine learning
+- Conducting causal research using Difference-in-Differences and panel data
+- Building analytical web applications during a summer internship at IBS
+- Preparing for university entrance exams in mathematics and computer science
 - Interested in quantitative research, applied statistics, and AI
 
-## Featured projects
+## Featured Projects
 
-- [IBS School Analytics Dashboard](https://github.com/VladislavLytkin/IBS-Dashboard-2026)  
-  Full-stack analytical dashboard built with React, TypeScript, Node.js, and Express.
+### [IBS School Analytics Dashboard](https://github.com/VladislavLytkin/IBS-Dashboard-2026)
 
-- [Data Research at Lyceum](https://github.com/VladislavLytkin/DataResearchAtLyceum)  
-  Data analysis and research projects developed at HSE Lyceum.
+A full-stack analytics dashboard built during a summer internship at IBS.
 
-- [Algorithms and Data Structures](https://github.com/VladislavLytkin/FacultyOfComputerScienceLyceum)  
-  Python implementations and educational projects.
+**Stack:** React, TypeScript, Node.js, Express, PostgreSQL
+
+## Current Research
+
+I am currently preparing a public and reproducible version of my research on
+last-mile delivery, causal inference, and changes in delivery zones.
+
+The project uses Difference-in-Differences, event-study models, panel data,
+fixed effects, clustered standard errors, and sensitivity analysis.
 
 ## Technologies
 
-Python · pandas · NumPy · scikit-learn · statsmodels · Jupyter  
-SQL · React · TypeScript · Node.js · Express · Git
+**Data and research:** Python, pandas, NumPy, scikit-learn, statsmodels, Jupyter, SQL  
+**Web development:** React, TypeScript, Node.js, Express, PostgreSQL  
+**Tools:** Git, GitHub, LaTeX
