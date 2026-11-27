@@ -1,6 +1,6 @@
 # Vladislav Lytkin
 
-Student at HSE Lyceum interested in data science, applied statistics,
+Student at CPM (Central of Pedagogic Mastery) interested in data science, applied statistics,
 causal inference, machine learning, and quantitative research.
 
 I work primarily with Python and use statistical modelling, panel data,
