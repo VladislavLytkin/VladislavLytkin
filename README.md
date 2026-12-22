@@ -1,6 +1,6 @@
 # Vladislav Lytkin
 
-Student at CPM (Central of Pedagogic Mastery) interested in data science, applied statistics,
+Student at CPM (Center of Pedagogical Mastery) interested in data science, applied statistics,
 causal inference, machine learning, and quantitative research.
 
 I work primarily with Python and use statistical modelling, panel data,
@@ -27,10 +27,27 @@ The project uses:
 
 [Read the thesis PDF](https://github.com/VladislavLytkin/last-mile-delivery-stats/blob/main/thesis/main.pdf)
 
-> **Note:** This repository is a snapshot of the completed thesis. A newer, more
-> advanced version is in active development in a private repository: a reusable
-> Python framework for causal analysis of staggered interventions, with built-in
-> design diagnostics. Available on request.
+> **Note:** The public repository is a snapshot of the completed thesis. A newer,
+> more advanced version is kept in my research supervisor's private repository.
+
+---
+
+### Apodeixis (private, in development)
+
+A diagnostic-first Python framework for causal analysis of staggered
+interventions in panel data. A separate project inspired by the last-mile
+delivery study: it checks support, outcome maturity, and pre-trends before
+allowing a causal interpretation.
+
+---
+
+### [MultiConverter](https://github.com/VladislavLytkin/MultiConverter)
+
+A local desktop file converter for Windows, macOS, and Linux: source code, whole
+projects, Jupyter notebooks, Markdown with formulas, office documents, and images
+to PDF and other formats. Files are never uploaded anywhere.
+
+**Stack:** Python, PySide6, Qt WebEngine, GitHub Actions
 
 ---
 
@@ -40,7 +57,7 @@ A full-stack school analytics dashboard developed during a summer internship
 at IBS. The application includes academic performance, olympiad, exam,
 volunteering, and student-risk analytics.
 
-**Stack:** React, TypeScript, Node.js, Express, PostgreSQL
+**Stack:** React, TypeScript, Node.js, Express
 
 ## About Me
 
