@@ -27,6 +27,11 @@ The project uses:
 
 [Read the thesis PDF](https://github.com/VladislavLytkin/last-mile-delivery-stats/blob/main/thesis/main.pdf)
 
+> **Note:** This repository is a snapshot of the completed thesis. A newer, more
+> advanced version is in active development in a private repository: a reusable
+> Python framework for causal analysis of staggered interventions, with built-in
+> design diagnostics. Available on request.
+
 ---
 
 ### [IBS School Analytics Dashboard](https://github.com/VladislavLytkin/IBS-Dashboard-2026)
