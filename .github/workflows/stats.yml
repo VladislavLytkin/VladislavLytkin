@@ -19,7 +19,7 @@ jobs:
           card: stats
           options: username=${{ github.repository_owner }}&include_all_commits=true&hide=stars,prs,issues,contribs&hide_rank=true&theme=dark&hide_border=true&custom_title=Total%20Commits
           path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN }}
 
       - name: Save card
         run: |
