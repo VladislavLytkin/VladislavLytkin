@@ -75,3 +75,5 @@ volunteering, and student-risk analytics.
 **Statistics:** panel data, fixed effects, Difference-in-Differences, event studies  
 **Web development:** React, TypeScript, Node.js, Express, PostgreSQL  
 **Tools:** Git, GitHub Actions, Poetry, LaTeX, DVC
+
+![Total commits](./profile/stats.svg)
